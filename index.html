@@ -1,12 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pragati Agrawal | PhD Scholar, IISER Bhopal</title>
   <meta name="description" content="Pragati Agrawal is a PhD scholar in Data Science and Engineering at IISER Bhopal. Her research covers medical imaging, deep learning and high-performance computing.">
   <meta name="author" content="Pragati Agrawal">
-  <meta name="theme-color" content="#0a0f1a">
   <meta property="og:title" content="Pragati Agrawal | PhD Scholar, IISER Bhopal">
   <meta property="og:description" content="Medical imaging, deep learning and high-performance computing.">
   <meta property="og:image" content="assets/portrait.jpg">
@@ -14,33 +13,15 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <script>document.documentElement.classList.replace('no-js', 'js');</script>
-  <script type="importmap">
-    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
-  </script>
 </head>
 <body>
-  <!-- Intro -->
-  <div class="preloader" aria-hidden="true">
-    <svg class="monogram" viewBox="0 0 120 120">
-      <circle cx="60" cy="60" r="54" />
-      <text x="60" y="73" text-anchor="middle">PA</text>
-    </svg>
-  </div>
-
-  <div class="scroll-progress" aria-hidden="true"></div>
-  <canvas id="bg-canvas" aria-hidden="true"></canvas>
-  <canvas id="fg-canvas" aria-hidden="true"></canvas>
-  <div class="cursor-dot" aria-hidden="true"></div>
-  <div class="cursor-ring" aria-hidden="true"></div>
-
   <header class="site-header">
     <nav class="nav container" aria-label="Main">
-      <a class="brand" href="#top"><span class="brand-mark">PA</span> Pragati Agrawal</a>
+      <a class="brand" href="#top">Pragati Agrawal</a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
-        <span></span><span></span>
+        <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="nav-links">
         <li><a href="#about">About</a></li>
@@ -52,114 +33,89 @@
   </header>
 
   <main id="top">
-    <!-- Hero -->
     <section class="hero container">
       <div class="hero-text">
-        <p class="eyebrow reveal">PhD Scholar &nbsp;·&nbsp; IISER Bhopal</p>
-        <h1 class="hero-name" aria-label="Pragati Agrawal">
-          <span class="line">Pragati</span>
-          <span class="line italic">Agrawal</span>
-        </h1>
-        <p class="hero-role reveal" style="--d: .55s">
-          Researching
-          <span class="rotator" aria-live="polite">
-            <span class="active">Medical Imaging</span>
-            <span>Deep Learning</span>
-            <span>High-Performance Computing</span>
-            <span>AI for Healthcare</span>
-          </span>
+        <p class="eyebrow">PhD Scholar · Data Science &amp; Engineering</p>
+        <h1>Pragati Agrawal</h1>
+        <p class="lead">
+          I work on medical imaging, deep learning and high-performance computing at the
+          Indian Institute of Science Education and Research (IISER) Bhopal.
         </p>
-        <p class="lead reveal" style="--d: .7s">
-          Department of Data Science and Engineering, Indian Institute of Science
-          Education and Research (IISER) Bhopal.
-        </p>
-        <div class="hero-actions reveal" style="--d: .85s">
-          <a class="btn btn-gold magnetic" href="#contact"><span>Get in touch</span></a>
-          <a class="btn btn-line magnetic" href="#research"><span>Explore research</span></a>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:pragati26@iiserb.ac.in">Get in touch</a>
+          <a class="btn btn-ghost" href="#research">My research</a>
         </div>
-        <ul class="quick-links reveal" style="--d: 1s" aria-label="Profiles">
-          <li><a href="mailto:pragati26@iiserb.ac.in">Email</a></li>
-          <li><a href="https://github.com/pragatiagrawal063" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="https://bdslab-iiserb.github.io/" target="_blank" rel="noopener">BDS Lab</a></li>
+        <ul class="quick-links" aria-label="Profiles">
+          <li>
+            <a href="mailto:pragati26@iiserb.ac.in" aria-label="Email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              Email
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/pragatiagrawal063" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a href="https://bdslab-iiserb.github.io/" target="_blank" rel="noopener" aria-label="Biomedical Data Science Lab">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              Lab
+            </a>
+          </li>
         </ul>
       </div>
-      <figure class="hero-photo reveal" style="--d: .3s">
-        <img id="portrait" src="assets/portrait.jpg" alt="Portrait of Pragati Agrawal" width="600" height="600">
+      <figure class="hero-photo">
+        <img src="assets/portrait.jpg" alt="Portrait of Pragati Agrawal" width="600" height="600">
       </figure>
-      <a class="scroll-cue" href="#about" aria-label="Scroll to About"><span></span></a>
     </section>
 
-    <!-- About -->
     <section id="about" class="section container">
-      <header class="section-head reveal">
-        <span class="numeral">I</span>
-        <h2>About</h2>
-        <span class="rule"></span>
-      </header>
-      <div class="about-grid">
-        <blockquote class="pull-quote reveal">
-          “Where <em>medical imaging</em>, <em>deep learning</em> and
-          <em>high-performance computing</em> meet.”
-        </blockquote>
-        <div class="about-body">
-          <p class="reveal">
-            I am a PhD scholar in the Department of Data Science and Engineering at the
-            <strong>Indian Institute of Science Education and Research (IISER) Bhopal</strong>.
-            I work under the supervision of
-            <a href="https://sites.google.com/view/tanmaybasu/" target="_blank" rel="noopener">Dr Tanmay Basu</a>
-            in the <a href="https://bdslab-iiserb.github.io/" target="_blank" rel="noopener">Biomedical Data Science Lab</a>.
-          </p>
-          <p class="reveal">
-            My research sits where medical imaging, deep learning and high-performance computing meet.
-            I have worked on AI-driven healthcare, video analytics and secure model deployment.
-            Before my PhD, I studied mathematics and computing at Banaras Hindu University, Varanasi.
-          </p>
-          <dl class="facts reveal">
-            <div><dt>Department</dt><dd>Data Science &amp; Engineering</dd></div>
-            <div><dt>Supervisor</dt><dd>Dr Tanmay Basu</dd></div>
-            <div><dt>Lab</dt><dd>Biomedical Data Science Lab</dd></div>
-            <div><dt>Based in</dt><dd>Bhopal, India</dd></div>
-          </dl>
-        </div>
+      <h2 class="section-title">About</h2>
+      <div class="prose">
+        <p>
+          I am a PhD scholar in the Department of Data Science and Engineering at the
+          <strong>Indian Institute of Science Education and Research (IISER) Bhopal</strong>.
+          I work under the supervision of
+          <a href="https://sites.google.com/view/tanmaybasu/" target="_blank" rel="noopener">Dr Tanmay Basu</a>
+          in the <a href="https://bdslab-iiserb.github.io/" target="_blank" rel="noopener">Biomedical Data Science Lab</a>.
+        </p>
+        <p>
+          My research sits where medical imaging, deep learning and high-performance computing meet.
+          I have worked on AI-driven healthcare, video analytics and secure model deployment.
+          Before my PhD, I studied mathematics and computing at Banaras Hindu University, Varanasi.
+        </p>
       </div>
     </section>
 
-    <!-- Research -->
     <section id="research" class="section container">
-      <header class="section-head reveal">
-        <span class="numeral">II</span>
-        <h2>Research Interests</h2>
-        <span class="rule"></span>
-      </header>
+      <h2 class="section-title">Research Interests</h2>
       <div class="cards">
-        <article class="card tilt reveal" data-tilt>
-          <span class="card-num">01</span>
+        <article class="card">
           <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3"/></svg>
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
           </div>
           <h3>Medical Imaging</h3>
           <p>Analysing clinical images with computational methods to support diagnosis and healthcare decisions.</p>
         </article>
-        <article class="card tilt reveal" data-tilt style="--d: .1s">
-          <span class="card-num">02</span>
+        <article class="card">
           <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><path d="M7 7l3 4M7 17l3-4M14 12h3"/></svg>
+            <svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="5" cy="18" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="19" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 7l3 4M7 17l3-4M14 12h3" stroke="currentColor" stroke-width="1.6"/></svg>
           </div>
           <h3>Deep Learning</h3>
           <p>Neural network models for AI-driven healthcare and video analytics.</p>
         </article>
-        <article class="card tilt reveal" data-tilt>
-          <span class="card-num">03</span>
+        <article class="card">
           <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>
+            <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="9" y="9" width="6" height="6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3" stroke="currentColor" stroke-width="1.6"/></svg>
           </div>
           <h3>High-Performance Computing</h3>
           <p>Scaling the training and inference of deep learning models on parallel hardware.</p>
         </article>
-        <article class="card tilt reveal" data-tilt style="--d: .1s">
-          <span class="card-num">04</span>
+        <article class="card">
           <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
           </div>
           <h3>Secure Model Deployment</h3>
           <p>Deploying machine learning models so that they stay reliable and protect privacy.</p>
@@ -167,66 +123,42 @@
       </div>
     </section>
 
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>Medical Imaging</span><i>✦</i><span>Deep Learning</span><i>✦</i><span>High-Performance Computing</span><i>✦</i><span>AI for Healthcare</span><i>✦</i><span>Video Analytics</span><i>✦</i><span>Secure Deployment</span><i>✦</i>
-        <span>Medical Imaging</span><i>✦</i><span>Deep Learning</span><i>✦</i><span>High-Performance Computing</span><i>✦</i><span>AI for Healthcare</span><i>✦</i><span>Video Analytics</span><i>✦</i><span>Secure Deployment</span><i>✦</i>
-      </div>
-    </div>
-
-    <!-- Education -->
     <section id="education" class="section container">
-      <header class="section-head reveal">
-        <span class="numeral">III</span>
-        <h2>Education</h2>
-        <span class="rule"></span>
-      </header>
+      <h2 class="section-title">Education</h2>
       <ol class="timeline">
-        <li class="timeline-item reveal">
-          <span class="timeline-node" aria-hidden="true"></span>
-          <div class="timeline-date">2026 — Present</div>
-          <div class="timeline-card tilt" data-tilt="4">
+        <li class="timeline-item">
+          <div class="timeline-date">2026 – Present</div>
+          <div class="timeline-body">
             <h3>Ph.D., Data Science and Engineering</h3>
             <p class="institution">Indian Institute of Science Education and Research (IISER) Bhopal</p>
             <p class="detail">Supervisor: Dr Tanmay Basu · Biomedical Data Science Lab</p>
           </div>
         </li>
-        <li class="timeline-item reveal">
-          <span class="timeline-node" aria-hidden="true"></span>
-          <div class="timeline-date">2023 — 2025</div>
-          <div class="timeline-card tilt" data-tilt="4">
+        <li class="timeline-item">
+          <div class="timeline-date">2023 – 2025</div>
+          <div class="timeline-body">
             <h3>M.Sc., Mathematics and Computing</h3>
             <p class="institution">Banaras Hindu University (BHU), Varanasi</p>
-            <p class="detail">CGPA <strong>7.69</strong> / 10</p>
+            <p class="detail">CGPA: 7.69 / 10</p>
           </div>
         </li>
-        <li class="timeline-item reveal">
-          <span class="timeline-node" aria-hidden="true"></span>
-          <div class="timeline-date">2020 — 2023</div>
-          <div class="timeline-card tilt" data-tilt="4">
+        <li class="timeline-item">
+          <div class="timeline-date">2020 – 2023</div>
+          <div class="timeline-body">
             <h3>B.Sc. (Hons.), Mathematics</h3>
             <p class="institution">Banaras Hindu University (BHU), Varanasi</p>
-            <p class="detail">CGPA <strong>8.23</strong> / 10</p>
+            <p class="detail">CGPA: 8.23 / 10</p>
           </div>
         </li>
       </ol>
     </section>
 
-    <!-- Contact -->
     <section id="contact" class="section container">
-      <header class="section-head reveal">
-        <span class="numeral">IV</span>
-        <h2>Contact</h2>
-        <span class="rule"></span>
-      </header>
-      <div class="contact reveal">
-        <div class="contact-intro">
-          <h3>Let’s <em>connect.</em></h3>
-          <p>I’m happy to hear about research collaborations, questions about my work, or academic opportunities.</p>
-          <div class="contact-actions">
-            <a class="btn btn-gold magnetic" href="mailto:pragati26@iiserb.ac.in"><span>Write an email</span></a>
-            <button class="btn btn-line magnetic copy-email" type="button" data-email="pragati26@iiserb.ac.in"><span>Copy address</span></button>
-          </div>
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-card">
+        <div>
+          <h3>Let's connect</h3>
+          <p>I'm happy to hear about research collaborations, questions about my work, or academic opportunities.</p>
         </div>
         <dl class="contact-list">
           <div>
@@ -244,14 +176,23 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p><span class="brand-mark small">PA</span> &copy; <span id="year">2026</span> Pragati Agrawal</p>
+      <p>&copy; <span id="year">2026</span> Pragati Agrawal</p>
       <p><a href="#top">Back to top ↑</a></p>
     </div>
   </footer>
 
-  <div class="toast" role="status" aria-live="polite"></div>
-
-  <script src="js/main.js" defer></script>
-  <script type="module" src="js/scene.js"></script>
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.getElementById('nav-links');
+    toggle.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
